@@ -1,3 +1,4 @@
+![Asset Allocation & Capital Optimization Frontier](https://github.com/johnc1108/Stochastic-Solvency-Optimization-Engine/blob/main/final_solvency_frontier.png?raw=true)
 # Stochastic Solvency & Capital Optimization Engine
 
 An end-to-end quantitative risk management platform built to model institutional balance sheet solvency under joint equity market risk and stochastic macro interest rate regimes. The system utilizes a 10,000-path Monte Carlo engine to calculate capital adequacy requirements and optimize asset allocation strategies against strict regulatory ruin constraints.
