@@ -35,7 +35,7 @@ The platform is designed using a modular, decoupled architecture, separating emp
 
 - **The Danger of Naive Asset Allocation:** A non-optimized, high-equity allocation regime exposes the balance sheet to severe equity downturns, resulting in an institutional Probability of Ruin exceeding acceptable regulatory baselines. 
 - **The Exploding Capital Penalty:** As allocation weights shift heavily toward volatile equities, the outcome variance increases exponentially, causing the regulator-enforced Solvency Capital Requirement (SCR) to trigger and spike sharply to absorb tail-risk.
-- **The Optimal Regulatory Sweet Spot:** The optimizer identified that a mix of **40% Equities and 60% CIR-linked bonds** successfully maximizes expected asset surplus while keeping the **Probability of Ruin at an ultra-safe 1.58%**—fully complying with strict risk-tolerance thresholds ($P[\text{Ruin}] \le 5\%$) without triggering an expensive SCR capital lock-up penalty.
+- - **The Optimal Regulatory Sweet Spot:** The optimizer identified that a balanced mix of **50% Equities and 50% CIR-linked bonds** (marked by the blue star) represents the maximum efficiency frontier. This portfolio successfully maximizes the expected asset surplus to **608.9 units** while maintaining a **Probability of Ruin of exactly 3.02%**—fully complying with strict regulatory thresholds ($P[\text{Ruin}] \le 5\%$) without crossing into the dangerous infeasible risk zone.
 
 ---
 
